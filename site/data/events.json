@@ -1,40 +1,7 @@
 {
   "source": "https://substanz-club.com/alle-events",
-  "updatedAt": "2026-11-29T06:06:34Z",
+  "updatedAt": "2026-12-01T07:27:52Z",
   "events": [
-    {
-      "id": "80b8bb65da624eaaeb4c5be0@substanz-events",
-      "date": "2026-11-27",
-      "title": "GIMME INDIEROCK",
-      "description": "Der substanzielle Indie-Freitag mit Bavarian Mobile Disco",
-      "start": null,
-      "doors": "18:30",
-      "category": "Sonstiges",
-      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-11-27",
-      "source": "https://substanz-club.com/alle-events"
-    },
-    {
-      "id": "b369c72d14c0ddcc8c92f24e@substanz-events",
-      "date": "2026-11-28",
-      "title": "DANCE LIKE NOBODYS WATCHING",
-      "description": "Mix aus allen Genres (außer Schlager!) mit DJ Robert Pointner",
-      "start": null,
-      "doors": "18:30",
-      "category": "Party",
-      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-11-28",
-      "source": "https://substanz-club.com/alle-events"
-    },
-    {
-      "id": "f75d13f6275484b4f76b0d2c@substanz-events",
-      "date": "2026-11-29",
-      "title": "INDIE MUNICH SHOWCASE SESSION",
-      "description": "3-Year Anniversary Special With Felsongwriter, Diana Hübel and Ryan Inglis",
-      "start": "19:00",
-      "doors": "18:30",
-      "category": "Konzert",
-      "ticket": "https://mmdb.musoc.de/event/?slug=showcase-session-substanz&occurrence_id=262",
-      "source": "https://substanz-club.com/alle-events"
-    },
     {
       "id": "083b2585318361e3e218ed8a@substanz-events",
       "date": "2026-11-30",
@@ -179,14 +146,36 @@
       "source": "https://substanz-club.com/alle-events"
     },
     {
+      "id": "0c4c43778b084b595b71b57a@substanz-events",
+      "date": "2026-12-19",
+      "title": "BURLE-X-MESS",
+      "description": "Poppy Reverie’s Burlesque Show (X-Mas Edition)",
+      "start": "20:00",
+      "doors": "18:30",
+      "category": "Sonstiges",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-19",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
       "id": "eae102d15096b1adabf8b103@substanz-events",
       "date": "2026-12-19",
       "title": "MOVE ON UP",
       "description": "Funk & Soul mit DJ Don Schmocko",
-      "start": null,
-      "doors": "18:30",
+      "start": "22:00",
+      "doors": null,
       "category": "Party",
       "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-19",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "e8e7b0db847675abbf01dca2@substanz-events",
+      "date": "2026-12-21",
+      "title": "RAKETENUMSCHAU + QUIRINELLO",
+      "description": "Weihnachtskonzert",
+      "start": "19:30",
+      "doors": "18:30",
+      "category": "Konzert",
+      "ticket": "https://tickets.muenchenticket.de/shop?hiqp=$_hqpbFBrZGFINU9BU2JBTUpLQ3BPQVBmWDd5b0lVbWd6SmwrNk9NZ3FUNFlFNExOSEdHQTZyaXdFdHpQdzVXbnB0Z2taVXU0Tyt2Tjd4c2d6VVAvVDRnWWF2SmJZcFNwc0tmVEJrS2ozdVpabER1V2hOQXFKWXpMNTRYLzE4NGRzeFQ0bHZMeUF3VVJMY2lZOGpKYmszdTVQL050dzhqaHQvNGVSVXc0c1JhQVVVaDdRaEwwSnJxWVdOU0htdWQ2STlPcDU1a2FCdmt6emZkL0ZYMkgwdk9CN1Z0akgwM2NQVU1aUTJQdjBnZ09FZ2Z4V3E5ako3cGUrT0VmM0szWmlZa25OeEtOVEFsUVZKRHBYMEUxM1JqOEtWTUt5QW96eHVoMkNtQVF2bDJodm9vWGw3endsa2VPSGN6Y1pkRjl4b2F1MThSQW0yUGM1VT0=",
       "source": "https://substanz-club.com/alle-events"
     },
     {
