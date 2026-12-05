@@ -1,18 +1,7 @@
 {
   "source": "https://substanz-club.com/alle-events",
-  "updatedAt": "2026-12-04T06:12:05Z",
+  "updatedAt": "2026-12-05T06:09:19Z",
   "events": [
-    {
-      "id": "a946b0fb6ee09abc2d8c5899@substanz-events",
-      "date": "2026-12-03",
-      "title": "KARAOKE PARTY",
-      "description": "Host Elizaveta stimmt ein und dann gehört die Bühne euch! Und davor gibt es als Warmup unsere Happy Hour „Spritz before Hits“",
-      "start": "21:00",
-      "doors": "18:30",
-      "category": "Karaoke",
-      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-03",
-      "source": "https://substanz-club.com/alle-events"
-    },
     {
       "id": "337e6ea253f1e6710c0a01f9@substanz-events",
       "date": "2026-12-04",
