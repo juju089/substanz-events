@@ -1,18 +1,7 @@
 {
   "source": "https://substanz-club.com/alle-events",
-  "updatedAt": "2026-12-05T06:09:19Z",
+  "updatedAt": "2026-12-06T14:24:18Z",
   "events": [
-    {
-      "id": "337e6ea253f1e6710c0a01f9@substanz-events",
-      "date": "2026-12-04",
-      "title": "HITS TO HEAD",
-      "description": "Bestes Indie-tainment mit DJ Tom Yorba",
-      "start": null,
-      "doors": "18:30",
-      "category": "Party",
-      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-04",
-      "source": "https://substanz-club.com/alle-events"
-    },
     {
       "id": "3ecdf329a383602e286a396a@substanz-events",
       "date": "2026-12-05",
