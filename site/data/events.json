@@ -1,18 +1,7 @@
 {
   "source": "https://substanz-club.com/alle-events",
-  "updatedAt": "2026-12-06T14:24:18Z",
+  "updatedAt": "2026-12-07T16:58:11Z",
   "events": [
-    {
-      "id": "3ecdf329a383602e286a396a@substanz-events",
-      "date": "2026-12-05",
-      "title": "DANCE ON DECK",
-      "description": "Soul, Disco Funk & Hip-Hop mit DJ کش (kesch) & Phizzle",
-      "start": null,
-      "doors": "18:30",
-      "category": "Party",
-      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-05",
-      "source": "https://substanz-club.com/alle-events"
-    },
     {
       "id": "e2e9ad650605bc5cdde7a345@substanz-events",
       "date": "2026-12-07",
@@ -55,6 +44,17 @@
       "doors": "18:30",
       "category": "Sonstiges",
       "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-12",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "5014c97393e5a3de90f59d22@substanz-events",
+      "date": "2026-12-13",
+      "title": "SCHOOL OF ROCK",
+      "description": "Abschlusskonzert der 2. Saison der School of Rock Candidplatz",
+      "start": "17:00",
+      "doors": "16:30",
+      "category": "Konzert",
+      "ticket": null,
       "source": "https://substanz-club.com/alle-events"
     },
     {
