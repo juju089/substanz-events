@@ -1,18 +1,7 @@
 {
   "source": "https://substanz-club.com/alle-events",
-  "updatedAt": "2026-12-10T20:52:20Z",
+  "updatedAt": "2026-12-11T21:56:48Z",
   "events": [
-    {
-      "id": "a31f29a78124bbe9dcd22048@substanz-events",
-      "date": "2026-12-09",
-      "title": "SUBSTANZIELLES FRITZ KOLA BINGO",
-      "description": "Schnapszahlen, eine nostalgische Bingomaschine und ganz viel Glück Host: Elizaveta",
-      "start": "20:00",
-      "doors": "18:30",
-      "category": "Bingo",
-      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-09",
-      "source": "https://substanz-club.com/alle-events"
-    },
     {
       "id": "d4858fd6d7c4ac22d6c65f40@substanz-events",
       "date": "2026-12-11",
@@ -98,7 +87,7 @@
       "start": "22:00",
       "doors": null,
       "category": "Party",
-      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-19",
+      "ticket": null,
       "source": "https://substanz-club.com/alle-events"
     },
     {
@@ -153,6 +142,17 @@
       "start": null,
       "doors": "22:00",
       "category": "Party",
+      "ticket": null,
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "f674c9592eb028dc2a2b5554@substanz-events",
+      "date": "2027-01-14",
+      "title": "PUB QUIZ - HEALTH CHECK SPECIAL",
+      "description": "„Wissen, was gesund ist!“ präsentiert vom Wissenschaftsrat",
+      "start": "20:00",
+      "doors": "18:30",
+      "category": "Quiz",
       "ticket": null,
       "source": "https://substanz-club.com/alle-events"
     },
