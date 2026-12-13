@@ -1,29 +1,7 @@
 {
   "source": "https://substanz-club.com/alle-events",
-  "updatedAt": "2026-12-12T20:43:08Z",
+  "updatedAt": "2026-12-13T19:54:48Z",
   "events": [
-    {
-      "id": "d4858fd6d7c4ac22d6c65f40@substanz-events",
-      "date": "2026-12-11",
-      "title": "CHAMPAGNE SUPERNOVA",
-      "description": "Indie-Hits mit DJ Armin Linder",
-      "start": null,
-      "doors": "18:30",
-      "category": "Party",
-      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-11",
-      "source": "https://substanz-club.com/alle-events"
-    },
-    {
-      "id": "785bfaa086b8acca2baff086@substanz-events",
-      "date": "2026-12-12",
-      "title": "TIME 4 SOME ACTION",
-      "description": "Hiphop, Funk & Breaks mit Rawnfunkie und den Vorstadtrockers",
-      "start": null,
-      "doors": "18:30",
-      "category": "Sonstiges",
-      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-12",
-      "source": "https://substanz-club.com/alle-events"
-    },
     {
       "id": "5014c97393e5a3de90f59d22@substanz-events",
       "date": "2026-12-13",
