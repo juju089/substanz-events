@@ -1,18 +1,7 @@
 {
   "source": "https://substanz-club.com/alle-events",
-  "updatedAt": "2026-12-16T01:09:03Z",
+  "updatedAt": "2026-12-16T15:57:30Z",
   "events": [
-    {
-      "id": "03dd4242fa8cc3a28de00349@substanz-events",
-      "date": "2026-12-15",
-      "title": "MUNICH MUSIC QUIZ",
-      "description": "Happy quizzing! Weekly music quiz hosted in German and English. Guess songs, get drinks, have fun!",
-      "start": "19:30",
-      "doors": "18:30",
-      "category": "Quiz",
-      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-15",
-      "source": "https://substanz-club.com/alle-events"
-    },
     {
       "id": "f3abf87284541f1c6d0fb9d8@substanz-events",
       "date": "2026-12-17",
@@ -102,9 +91,9 @@
       "source": "https://substanz-club.com/alle-events"
     },
     {
-      "id": "e1a69dc9bfdccb4765f7cb25@substanz-events",
+      "id": "06b2c1ee59d30d0d9ac08e27@substanz-events",
       "date": "2026-12-31",
-      "title": "90S DAMPFER - NEW YEARS EDITION",
+      "title": "SILVESTER SAUSE: 90'S DAMPFER",
       "description": "Feiert zu den besten Hits der 90er mit uns ins neue Jahr rein! DJ Max Wild",
       "start": null,
       "doors": "22:00",
