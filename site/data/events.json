@@ -1,29 +1,7 @@
 {
   "source": "https://substanz-club.com/alle-events",
-  "updatedAt": "2026-12-19T10:45:14Z",
+  "updatedAt": "2026-12-20T10:49:03Z",
   "events": [
-    {
-      "id": "f3abf87284541f1c6d0fb9d8@substanz-events",
-      "date": "2026-12-17",
-      "title": "KARAOKE PARTY",
-      "description": "Host Elizaveta stimmt ein und dann gehört die Bühne euch! Und davor gibt es als Warmup unsere Happy Hour „Spritz before Hits“",
-      "start": "21:00",
-      "doors": "18:30",
-      "category": "Karaoke",
-      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-17",
-      "source": "https://substanz-club.com/alle-events"
-    },
-    {
-      "id": "f4e89f020a7a17c1b9938f34@substanz-events",
-      "date": "2026-12-18",
-      "title": "INDIE FRIDAY",
-      "description": "Der substanzielle Indie-Freitag mit wechselnden DJs",
-      "start": null,
-      "doors": "18:30",
-      "category": "Sonstiges",
-      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-18",
-      "source": "https://substanz-club.com/alle-events"
-    },
     {
       "id": "0c4c43778b084b595b71b57a@substanz-events",
       "date": "2026-12-19",
