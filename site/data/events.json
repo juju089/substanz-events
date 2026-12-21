@@ -1,29 +1,7 @@
 {
   "source": "https://substanz-club.com/alle-events",
-  "updatedAt": "2026-12-20T10:49:03Z",
+  "updatedAt": "2026-12-21T12:57:11Z",
   "events": [
-    {
-      "id": "0c4c43778b084b595b71b57a@substanz-events",
-      "date": "2026-12-19",
-      "title": "BURLE-X-MESS",
-      "description": "Poppy Reverie’s Burlesque Show (X-Mas Edition)",
-      "start": "20:00",
-      "doors": "18:30",
-      "category": "Sonstiges",
-      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-19",
-      "source": "https://substanz-club.com/alle-events"
-    },
-    {
-      "id": "eae102d15096b1adabf8b103@substanz-events",
-      "date": "2026-12-19",
-      "title": "MOVE ON UP",
-      "description": "Funk & Soul mit DJ Don Schmocko",
-      "start": "22:00",
-      "doors": null,
-      "category": "Party",
-      "ticket": null,
-      "source": "https://substanz-club.com/alle-events"
-    },
     {
       "id": "e8e7b0db847675abbf01dca2@substanz-events",
       "date": "2026-12-21",
@@ -71,12 +49,100 @@
     {
       "id": "06b2c1ee59d30d0d9ac08e27@substanz-events",
       "date": "2026-12-31",
-      "title": "SILVESTER SAUSE: 90'S DAMPFER",
+      "title": "SILVESTER SAUSE: 90's DAMPFER",
       "description": "Feiert zu den besten Hits der 90er mit uns ins neue Jahr rein! DJ Max Wild",
       "start": null,
       "doors": "22:00",
       "category": "Party",
       "ticket": null,
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "d7a2a7bb5573aba391e7b000@substanz-events",
+      "date": "2027-01-02",
+      "title": "DIE ETWAS ANDERE 80's PARTY",
+      "description": "Die besten Hits der 80er DJ Ron Maiden",
+      "start": null,
+      "doors": "18:30",
+      "category": "Party",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-02",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "9a6ba95b26b393affb627ece@substanz-events",
+      "date": "2027-01-05",
+      "title": "MUNICH MUSIC QUIZ",
+      "description": "Happy quizzing! Weekly music quiz hosted in German and English. Guess songs, get drinks, have fun!",
+      "start": "19:30",
+      "doors": "18:30",
+      "category": "Quiz",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-05",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "1b6e768d17206b9fc833e202@substanz-events",
+      "date": "2027-01-06",
+      "title": "SUBSTANZIELLES PUB QUIZ",
+      "description": "4 Runden, 40 Fragen und am Ende kann es nur EIN Gewinnerteam geben! Host: Anna",
+      "start": "20:00",
+      "doors": "18:30",
+      "category": "Quiz",
+      "ticket": "https://tickets.muenchenticket.de/shop?hiqp=$_hqpbFBrZGFINU9BU2JBTUpLQ3BPQVBmWDd5b0lVbWd6SmwrNk9NZ3FUNFlFNExOSEdHQTZyaXdFdHpQdzVXbnB0Z2taVXU0Tyt2Tjd4c2d6VVAvVDRnWWF2SmJZcFNwc0tmVEJrS2ozdVpabER1V2hOQXFKWXpMNTRYLzE4NGRzeFQ0bHZMeUF3VVJMY2lZOGpKYmszdTVQL050dzhqaHQvNGVSVXc0c1JhQVVVaDdRaEwwSnJxWVdOU0htdWQ2STlPcDU1a2FCdmt6emZkL0ZYMkgwdk9CN1Z0akgwM2NQVU1aUTJQdjBnZ09FZ2Z4V3E5ako3cGUrT0VmM0szWmlZa25OeEtOVEFsUTE1QnBYMEUxM1JqOEtWTUt5QW96eHVoMkNtQVF2bDJodm9vWGw3endsa2VPSGN6Y1pkRjl4b2F1MThSQW0yUGM1VT0=",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "4891e67ce2a3146de334ee93@substanz-events",
+      "date": "2027-01-07",
+      "title": "KARAOKE PARTY",
+      "description": "Host Elizaveta stimmt ein und dann gehört die Bühne euch! Und davor gibt es als Warmup unsere Happy Hour „Spritz before Hits“",
+      "start": "21:00",
+      "doors": "18:30",
+      "category": "Karaoke",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-07",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "305266e7f8fdca0336ade060@substanz-events",
+      "date": "2027-01-08",
+      "title": "SEASIDE",
+      "description": "Der substanzielle Indie-Friday: Pizza, Drinks & Indie-Disco DJ Phillinger",
+      "start": null,
+      "doors": "18:30",
+      "category": "Party",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-08",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "ffdad9b4d3f9c5dcfecc2d4f@substanz-events",
+      "date": "2027-01-09",
+      "title": "2000's DAMPFER",
+      "description": "Die besten Hits der Y2K-Era DJ Max Wild",
+      "start": null,
+      "doors": "18:30",
+      "category": "Party",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-09",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "3a2a24d95608c08b0f94f040@substanz-events",
+      "date": "2027-01-12",
+      "title": "MUNICH MUSIC QUIZ",
+      "description": "Happy quizzing! Weekly music quiz hosted in German and English. Guess songs, get drinks, have fun!",
+      "start": "19:30",
+      "doors": "18:30",
+      "category": "Quiz",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-12",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "86ccebf8e49ee755041608d9@substanz-events",
+      "date": "2027-01-13",
+      "title": "SUBSTANZIELLES FRITZ KOLA BINGO",
+      "description": "Schnapszahlen, eine nostalgische Bingomaschine und ganz viel Glück Host: Pegah",
+      "start": "20:00",
+      "doors": "18:30",
+      "category": "Bingo",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-13",
       "source": "https://substanz-club.com/alle-events"
     },
     {
@@ -87,7 +153,117 @@
       "start": "20:00",
       "doors": "18:30",
       "category": "Quiz",
-      "ticket": null,
+      "ticket": "https://tickets.muenchenticket.de/shop?hiqp=$_hqpbFBrZGFINU9BU2JBTUpLQ3BPQVBmWDd5b0lVbWd6SmwrNk9NZ3FUNFlFNExOSEdHQTZyaXdFdHpQdzVXbnB0Z2taVXU0Tyt2Tjd4c2d6VVAvVDRnWWF2SmJZcFNwc0tmVEJrS2ozdVpabER1V2hOQXFKWXpMNTRYLzE4NGRzeFQ0bHZMeUF3VVJMY2lZOGpKYmszdTVQL050dzhqaHQvNGVSVXc0c1JhQVVVaDdRaEwwSnJxWVdOU0htdWQ2STlPcDU1a2FCdmt6emZkL0ZYMkgwdk9CN1Z0akgwM2NQVU1aUTJQdjBnZ09FZ2Z4V3E5ako3cGUrT0VmM0szWmlZa25OeEtOVEFpUWxCQ3BYMEUxM1JqOEtWTUt5QW96eHVoMkNtQVF2bDJodm9vWGw3endsa2VPSGN6Y1pkRjl4b2F1MThSQW0yUGM1VT0=",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "2bab2aad4d873e263eebf58c@substanz-events",
+      "date": "2027-01-15",
+      "title": "GIMME INDIEROCK",
+      "description": "Der substanzielle Indie-Friday: : Pizza, Drinks & Indie-Disco DJ Phillinger",
+      "start": null,
+      "doors": "18:30",
+      "category": "Party",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-15",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "3c9ff4e13d6b5d5ee367cdfe@substanz-events",
+      "date": "2027-01-16",
+      "title": "DANCE LIKE NOBODYS WATCHING",
+      "description": "Mix aus allen Gernes (außer Schlager!) DJ Robert Poitner",
+      "start": null,
+      "doors": "18:30",
+      "category": "Party",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-16",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "006a694d0a39ee0fdad84416@substanz-events",
+      "date": "2027-01-19",
+      "title": "MUNICH MUSIC QUIZ",
+      "description": "Happy quizzing! Weekly music quiz hosted in German and English. Guess songs, get drinks, have fun!",
+      "start": "19:30",
+      "doors": "18:30",
+      "category": "Quiz",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-19",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "c2d4347be4ff25f4d9445201@substanz-events",
+      "date": "2027-01-20",
+      "title": "SUBSTANZIELLES PUB QUIZ",
+      "description": "4 Runden, 40 Fragen und am Ende kann es nur EIN Gewinnerteam geben! Host: Anna",
+      "start": "20:00",
+      "doors": "18:30",
+      "category": "Quiz",
+      "ticket": "https://tickets.muenchenticket.de/shop?hiqp=$_hqpbFBrZGFINU9BU2JBTUpLQ3BPQVBmWDd5b0lVbWd6SmwrNk9NZ3FUNFlFNExOSEdHQTZyaXdFdHpQdzVXbnB0Z2taVXU0Tyt2Tjd4c2d6VVAvVDRnWWF2SmJZcFNwc0tmVEJrS2ozdVpabER1V2hOQXFKWXpMNTRYLzE4NGRzeFQ0bHZMeUF3VVJMY2lZOGpKYmszdTVQL050dzhqaHQvNGVSVXc0c1JhQVVVaDdRaEwwSnJxWVdOU0htdWQ2STlPcDU1a2FCdmt6emZkL0ZYMkgwdk9CN1Z0akgwM2NQVU1aUTJQdjBnZ09FZ2Z4V3E5ako3cGUrT0VmM0szWmlZa25OeEtOVEFsUTE1R3BYMEUxM1JqOEtWTUt5QW96eHVoMkNtQVF2bDJodm9vWGw3endsa2VPSGN6Y1pkRjl4b2F1MThSQW0yUGM1VT0=",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "bb13e5d69faa7ed8171ea624@substanz-events",
+      "date": "2027-01-21",
+      "title": "KARAOKE PARTY",
+      "description": "Host Elizaveta stimmt ein und dann gehört die Bühne euch! Und davor gibt es als Warmup unsere Happy Hour „Spritz before Hits“",
+      "start": "21:00",
+      "doors": "18:30",
+      "category": "Karaoke",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-21",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "87ac4044d2ad786876f4d409@substanz-events",
+      "date": "2027-01-22",
+      "title": "HITS TO THE HEAD",
+      "description": "Der substanzielle Indie-Friday: : Pizza, Drinks & Indie-Disco DJ Tom Yerba",
+      "start": null,
+      "doors": "18:30",
+      "category": "Party",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-22",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "d3c1329088d8a468ce42fe8c@substanz-events",
+      "date": "2027-01-26",
+      "title": "MUNICH MUSIC QUIZ",
+      "description": "Happy quizzing! Weekly music quiz hosted in German and English. Guess songs, get drinks, have fun!",
+      "start": "19:30",
+      "doors": "18:30",
+      "category": "Quiz",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-26",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "f5a25f961f578c3bf5a087a3@substanz-events",
+      "date": "2027-01-27",
+      "title": "SUBSTANZIELLES FRITZ KOLA BINGO",
+      "description": "Schnapszahlen, eine nostalgische Bingomaschine und ganz viel Glück Host: Natan",
+      "start": "20:00",
+      "doors": "18:30",
+      "category": "Bingo",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-27",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "72232d73150c095c6b373fb5@substanz-events",
+      "date": "2027-01-28",
+      "title": "KARAOKE PARTY",
+      "description": "Host Elizaveta stimmt ein und dann gehört die Bühne euch! Und davor gibt es als Warmup unsere Happy Hour „Spritz before Hits“",
+      "start": "21:00",
+      "doors": "18:30",
+      "category": "Karaoke",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-28",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "a61e8a650dd6c8de173046c6@substanz-events",
+      "date": "2027-01-29",
+      "title": "FOOLS GOLD",
+      "description": "Der substanzielle Indie-Friday: : Pizza, Drinks & Indie-Disco DJ Sir Hannes",
+      "start": null,
+      "doors": "18:30",
+      "category": "Party",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-29",
       "source": "https://substanz-club.com/alle-events"
     },
     {

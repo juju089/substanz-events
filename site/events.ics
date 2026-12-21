@@ -6,32 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Substanz München
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:0c4c43778b084b595b71b57a@substanz-events
-DTSTAMP:20261220T104903Z
-DTSTART:20261219T190000Z
-SUMMARY:BURLE-X-MESS
-DESCRIPTION:Poppy Reverie’s Burlesque Show (X-Mas Edition)\nBeginn: 20:00
- \nEinlass: 18:30\nOffizielle Quelle: https://substanz-club.com/alle-events
- \nTickets / Reservierung: https://app.resmio.com/substanz/widget?fullscree
- n=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&fa
- cebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&ne
- wsletterSignup=true&width=400&nextAvailability=2026-12-19
-LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
-URL:https://substanz-club.com/alle-events
-END:VEVENT
-BEGIN:VEVENT
-UID:eae102d15096b1adabf8b103@substanz-events
-DTSTAMP:20261220T104903Z
-DTSTART:20261219T210000Z
-SUMMARY:MOVE ON UP
-DESCRIPTION:Funk & Soul mit DJ Don Schmocko\nBeginn: 22:00\nOffizielle Quel
- le: https://substanz-club.com/alle-events
-LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
-URL:https://substanz-club.com/alle-events
-END:VEVENT
-BEGIN:VEVENT
 UID:e8e7b0db847675abbf01dca2@substanz-events
-DTSTAMP:20261220T104903Z
+DTSTAMP:20261221T125711Z
 DTSTART:20261221T183000Z
 SUMMARY:RAKETENUMSCHAU + QUIRINELLO
 DESCRIPTION:Weihnachtskonzert\nBeginn: 19:30\nEinlass: 18:30\nOffizielle Qu
@@ -48,7 +24,7 @@ URL:https://substanz-club.com/alle-events
 END:VEVENT
 BEGIN:VEVENT
 UID:69fa766acf5217b921966cbe@substanz-events
-DTSTAMP:20261220T104903Z
+DTSTAMP:20261221T125711Z
 DTSTART:20261222T183000Z
 SUMMARY:MUNICH MUSIC QUIZ
 DESCRIPTION:Happy quizzing! Weekly music quiz hosted in German and English.
@@ -63,7 +39,7 @@ URL:https://substanz-club.com/alle-events
 END:VEVENT
 BEGIN:VEVENT
 UID:5b57c5b48ada314374b658d5@substanz-events
-DTSTAMP:20261220T104903Z
+DTSTAMP:20261221T125711Z
 DTSTART:20261223T190000Z
 SUMMARY:WEIHNACHTLICHES FRITZ KOLA BINGO
 DESCRIPTION:Schnapszahlen\, eine nostalgische Bingomaschine und ganz viel G
@@ -78,7 +54,7 @@ URL:https://substanz-club.com/alle-events
 END:VEVENT
 BEGIN:VEVENT
 UID:4f3ad6997d66437ec6122544@substanz-events
-DTSTAMP:20261220T104903Z
+DTSTAMP:20261221T125711Z
 DTSTART:20261230T190000Z
 SUMMARY:PORNO KARAOKE
 DESCRIPTION:Retro-Pornos von euch synchronisiert. It’s your right to be h
@@ -96,9 +72,9 @@ URL:https://substanz-club.com/alle-events
 END:VEVENT
 BEGIN:VEVENT
 UID:06b2c1ee59d30d0d9ac08e27@substanz-events
-DTSTAMP:20261220T104903Z
+DTSTAMP:20261221T125711Z
 DTSTART:20261231T210000Z
-SUMMARY:SILVESTER SAUSE: 90'S DAMPFER (Einlass\; Beginn offen)
+SUMMARY:SILVESTER SAUSE: 90's DAMPFER (Einlass\; Beginn offen)
 DESCRIPTION:Feiert zu den besten Hits der 90er mit uns ins neue Jahr rein! 
  DJ Max Wild\nBeginn nicht angegeben. Kalenderzeit = Einlass.\nEinlass: 22:
  00\nOffizielle Quelle: https://substanz-club.com/alle-events
@@ -106,19 +82,302 @@ LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
 URL:https://substanz-club.com/alle-events
 END:VEVENT
 BEGIN:VEVENT
+UID:d7a2a7bb5573aba391e7b000@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270102T173000Z
+SUMMARY:DIE ETWAS ANDERE 80's PARTY (Einlass\; Beginn offen)
+DESCRIPTION:Die besten Hits der 80er DJ Ron Maiden\nBeginn nicht angegeben.
+  Kalenderzeit = Einlass.\nEinlass: 18:30\nOffizielle Quelle: https://subst
+ anz-club.com/alle-events\nTickets / Reservierung: https://app.resmio.com/s
+ ubstanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&c
+ ommentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBack
+ groundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=202
+ 7-01-02
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:9a6ba95b26b393affb627ece@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270105T183000Z
+SUMMARY:MUNICH MUSIC QUIZ
+DESCRIPTION:Happy quizzing! Weekly music quiz hosted in German and English.
+  Guess songs\, get drinks\, have fun!\nBeginn: 19:30\nEinlass: 18:30\nOffi
+ zielle Quelle: https://substanz-club.com/alle-events\nTickets / Reservieru
+ ng: https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor
+ =%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontS
+ ize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&wi
+ dth=400&nextAvailability=2027-01-05
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:1b6e768d17206b9fc833e202@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270106T190000Z
+SUMMARY:SUBSTANZIELLES PUB QUIZ
+DESCRIPTION:4 Runden\, 40 Fragen und am Ende kann es nur EIN Gewinnerteam g
+ eben! Host: Anna\nBeginn: 20:00\nEinlass: 18:30\nOffizielle Quelle: https:
+ //substanz-club.com/alle-events\nTickets / Reservierung: https://tickets.m
+ uenchenticket.de/shop?hiqp=$_hqpbFBrZGFINU9BU2JBTUpLQ3BPQVBmWDd5b0lVbWd6Sm
+ wrNk9NZ3FUNFlFNExOSEdHQTZyaXdFdHpQdzVXbnB0Z2taVXU0Tyt2Tjd4c2d6VVAvVDRnWWF2
+ SmJZcFNwc0tmVEJrS2ozdVpabER1V2hOQXFKWXpMNTRYLzE4NGRzeFQ0bHZMeUF3VVJMY2lZOG
+ pKYmszdTVQL050dzhqaHQvNGVSVXc0c1JhQVVVaDdRaEwwSnJxWVdOU0htdWQ2STlPcDU1a2FC
+ dmt6emZkL0ZYMkgwdk9CN1Z0akgwM2NQVU1aUTJQdjBnZ09FZ2Z4V3E5ako3cGUrT0VmM0szWm
+ lZa25OeEtOVEFsUTE1QnBYMEUxM1JqOEtWTUt5QW96eHVoMkNtQVF2bDJodm9vWGw3endsa2VP
+ SGN6Y1pkRjl4b2F1MThSQW0yUGM1VT0=
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:4891e67ce2a3146de334ee93@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270107T200000Z
+SUMMARY:KARAOKE PARTY
+DESCRIPTION:Host Elizaveta stimmt ein und dann gehört die Bühne euch! Und
+  davor gibt es als Warmup unsere Happy Hour „Spritz before Hits“\nBegi
+ nn: 21:00\nEinlass: 18:30\nOffizielle Quelle: https://substanz-club.com/al
+ le-events\nTickets / Reservierung: https://app.resmio.com/substanz/widget?
+ fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled
+ =false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%23
+ 07a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-07
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:305266e7f8fdca0336ade060@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270108T173000Z
+SUMMARY:SEASIDE (Einlass\; Beginn offen)
+DESCRIPTION:Der substanzielle Indie-Friday: Pizza\, Drinks & Indie-Disco DJ
+  Phillinger\nBeginn nicht angegeben. Kalenderzeit = Einlass.\nEinlass: 18:
+ 30\nOffizielle Quelle: https://substanz-club.com/alle-events\nTickets / Re
+ servierung: https://app.resmio.com/substanz/widget?fullscreen=true&backgro
+ undColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=tr
+ ue&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup
+ =true&width=400&nextAvailability=2027-01-08
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:ffdad9b4d3f9c5dcfecc2d4f@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270109T173000Z
+SUMMARY:2000's DAMPFER (Einlass\; Beginn offen)
+DESCRIPTION:Die besten Hits der Y2K-Era DJ Max Wild\nBeginn nicht angegeben
+ . Kalenderzeit = Einlass.\nEinlass: 18:30\nOffizielle Quelle: https://subs
+ tanz-club.com/alle-events\nTickets / Reservierung: https://app.resmio.com/
+ substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&
+ commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBac
+ kgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=20
+ 27-01-09
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:3a2a24d95608c08b0f94f040@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270112T183000Z
+SUMMARY:MUNICH MUSIC QUIZ
+DESCRIPTION:Happy quizzing! Weekly music quiz hosted in German and English.
+  Guess songs\, get drinks\, have fun!\nBeginn: 19:30\nEinlass: 18:30\nOffi
+ zielle Quelle: https://substanz-club.com/alle-events\nTickets / Reservieru
+ ng: https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor
+ =%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontS
+ ize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&wi
+ dth=400&nextAvailability=2027-01-12
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:86ccebf8e49ee755041608d9@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270113T190000Z
+SUMMARY:SUBSTANZIELLES FRITZ KOLA BINGO
+DESCRIPTION:Schnapszahlen\, eine nostalgische Bingomaschine und ganz viel G
+ lück Host: Pegah\nBeginn: 20:00\nEinlass: 18:30\nOffizielle Quelle: https
+ ://substanz-club.com/alle-events\nTickets / Reservierung: https://app.resm
+ io.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23
+ ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&
+ linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailabi
+ lity=2027-01-13
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
 UID:f674c9592eb028dc2a2b5554@substanz-events
-DTSTAMP:20261220T104903Z
+DTSTAMP:20261221T125711Z
 DTSTART:20270114T190000Z
 SUMMARY:PUB QUIZ - HEALTH CHECK SPECIAL
 DESCRIPTION:„Wissen\, was gesund ist!“ präsentiert vom Wissenschaftsra
  t\nBeginn: 20:00\nEinlass: 18:30\nOffizielle Quelle: https://substanz-club
- .com/alle-events
+ .com/alle-events\nTickets / Reservierung: https://tickets.muenchenticket.d
+ e/shop?hiqp=$_hqpbFBrZGFINU9BU2JBTUpLQ3BPQVBmWDd5b0lVbWd6SmwrNk9NZ3FUNFlFN
+ ExOSEdHQTZyaXdFdHpQdzVXbnB0Z2taVXU0Tyt2Tjd4c2d6VVAvVDRnWWF2SmJZcFNwc0tmVEJ
+ rS2ozdVpabER1V2hOQXFKWXpMNTRYLzE4NGRzeFQ0bHZMeUF3VVJMY2lZOGpKYmszdTVQL050d
+ zhqaHQvNGVSVXc0c1JhQVVVaDdRaEwwSnJxWVdOU0htdWQ2STlPcDU1a2FCdmt6emZkL0ZYMkg
+ wdk9CN1Z0akgwM2NQVU1aUTJQdjBnZ09FZ2Z4V3E5ako3cGUrT0VmM0szWmlZa25OeEtOVEFpU
+ WxCQ3BYMEUxM1JqOEtWTUt5QW96eHVoMkNtQVF2bDJodm9vWGw3endsa2VPSGN6Y1pkRjl4b2F
+ 1MThSQW0yUGM1VT0=
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:2bab2aad4d873e263eebf58c@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270115T173000Z
+SUMMARY:GIMME INDIEROCK (Einlass\; Beginn offen)
+DESCRIPTION:Der substanzielle Indie-Friday: : Pizza\, Drinks & Indie-Disco 
+ DJ Phillinger\nBeginn nicht angegeben. Kalenderzeit = Einlass.\nEinlass: 1
+ 8:30\nOffizielle Quelle: https://substanz-club.com/alle-events\nTickets / 
+ Reservierung: https://app.resmio.com/substanz/widget?fullscreen=true&backg
+ roundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=
+ true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSign
+ up=true&width=400&nextAvailability=2027-01-15
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:3c9ff4e13d6b5d5ee367cdfe@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270116T173000Z
+SUMMARY:DANCE LIKE NOBODYS WATCHING (Einlass\; Beginn offen)
+DESCRIPTION:Mix aus allen Gernes (außer Schlager!) DJ Robert Poitner\nBegi
+ nn nicht angegeben. Kalenderzeit = Einlass.\nEinlass: 18:30\nOffizielle Qu
+ elle: https://substanz-club.com/alle-events\nTickets / Reservierung: https
+ ://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%2355555
+ 5&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&
+ height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&n
+ extAvailability=2027-01-16
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:006a694d0a39ee0fdad84416@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270119T183000Z
+SUMMARY:MUNICH MUSIC QUIZ
+DESCRIPTION:Happy quizzing! Weekly music quiz hosted in German and English.
+  Guess songs\, get drinks\, have fun!\nBeginn: 19:30\nEinlass: 18:30\nOffi
+ zielle Quelle: https://substanz-club.com/alle-events\nTickets / Reservieru
+ ng: https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor
+ =%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontS
+ ize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&wi
+ dth=400&nextAvailability=2027-01-19
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:c2d4347be4ff25f4d9445201@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270120T190000Z
+SUMMARY:SUBSTANZIELLES PUB QUIZ
+DESCRIPTION:4 Runden\, 40 Fragen und am Ende kann es nur EIN Gewinnerteam g
+ eben! Host: Anna\nBeginn: 20:00\nEinlass: 18:30\nOffizielle Quelle: https:
+ //substanz-club.com/alle-events\nTickets / Reservierung: https://tickets.m
+ uenchenticket.de/shop?hiqp=$_hqpbFBrZGFINU9BU2JBTUpLQ3BPQVBmWDd5b0lVbWd6Sm
+ wrNk9NZ3FUNFlFNExOSEdHQTZyaXdFdHpQdzVXbnB0Z2taVXU0Tyt2Tjd4c2d6VVAvVDRnWWF2
+ SmJZcFNwc0tmVEJrS2ozdVpabER1V2hOQXFKWXpMNTRYLzE4NGRzeFQ0bHZMeUF3VVJMY2lZOG
+ pKYmszdTVQL050dzhqaHQvNGVSVXc0c1JhQVVVaDdRaEwwSnJxWVdOU0htdWQ2STlPcDU1a2FC
+ dmt6emZkL0ZYMkgwdk9CN1Z0akgwM2NQVU1aUTJQdjBnZ09FZ2Z4V3E5ako3cGUrT0VmM0szWm
+ lZa25OeEtOVEFsUTE1R3BYMEUxM1JqOEtWTUt5QW96eHVoMkNtQVF2bDJodm9vWGw3endsa2VP
+ SGN6Y1pkRjl4b2F1MThSQW0yUGM1VT0=
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:bb13e5d69faa7ed8171ea624@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270121T200000Z
+SUMMARY:KARAOKE PARTY
+DESCRIPTION:Host Elizaveta stimmt ein und dann gehört die Bühne euch! Und
+  davor gibt es als Warmup unsere Happy Hour „Spritz before Hits“\nBegi
+ nn: 21:00\nEinlass: 18:30\nOffizielle Quelle: https://substanz-club.com/al
+ le-events\nTickets / Reservierung: https://app.resmio.com/substanz/widget?
+ fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled
+ =false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%23
+ 07a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-21
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:87ac4044d2ad786876f4d409@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270122T173000Z
+SUMMARY:HITS TO THE HEAD (Einlass\; Beginn offen)
+DESCRIPTION:Der substanzielle Indie-Friday: : Pizza\, Drinks & Indie-Disco 
+ DJ Tom Yerba\nBeginn nicht angegeben. Kalenderzeit = Einlass.\nEinlass: 18
+ :30\nOffizielle Quelle: https://substanz-club.com/alle-events\nTickets / R
+ eservierung: https://app.resmio.com/substanz/widget?fullscreen=true&backgr
+ oundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=t
+ rue&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignu
+ p=true&width=400&nextAvailability=2027-01-22
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:d3c1329088d8a468ce42fe8c@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270126T183000Z
+SUMMARY:MUNICH MUSIC QUIZ
+DESCRIPTION:Happy quizzing! Weekly music quiz hosted in German and English.
+  Guess songs\, get drinks\, have fun!\nBeginn: 19:30\nEinlass: 18:30\nOffi
+ zielle Quelle: https://substanz-club.com/alle-events\nTickets / Reservieru
+ ng: https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor
+ =%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontS
+ ize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&wi
+ dth=400&nextAvailability=2027-01-26
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:f5a25f961f578c3bf5a087a3@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270127T190000Z
+SUMMARY:SUBSTANZIELLES FRITZ KOLA BINGO
+DESCRIPTION:Schnapszahlen\, eine nostalgische Bingomaschine und ganz viel G
+ lück Host: Natan\nBeginn: 20:00\nEinlass: 18:30\nOffizielle Quelle: https
+ ://substanz-club.com/alle-events\nTickets / Reservierung: https://app.resm
+ io.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23
+ ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&
+ linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailabi
+ lity=2027-01-27
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:72232d73150c095c6b373fb5@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270128T200000Z
+SUMMARY:KARAOKE PARTY
+DESCRIPTION:Host Elizaveta stimmt ein und dann gehört die Bühne euch! Und
+  davor gibt es als Warmup unsere Happy Hour „Spritz before Hits“\nBegi
+ nn: 21:00\nEinlass: 18:30\nOffizielle Quelle: https://substanz-club.com/al
+ le-events\nTickets / Reservierung: https://app.resmio.com/substanz/widget?
+ fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled
+ =false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%23
+ 07a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-28
+LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
+URL:https://substanz-club.com/alle-events
+END:VEVENT
+BEGIN:VEVENT
+UID:a61e8a650dd6c8de173046c6@substanz-events
+DTSTAMP:20261221T125711Z
+DTSTART:20270129T173000Z
+SUMMARY:FOOLS GOLD (Einlass\; Beginn offen)
+DESCRIPTION:Der substanzielle Indie-Friday: : Pizza\, Drinks & Indie-Disco 
+ DJ Sir Hannes\nBeginn nicht angegeben. Kalenderzeit = Einlass.\nEinlass: 1
+ 8:30\nOffizielle Quelle: https://substanz-club.com/alle-events\nTickets / 
+ Reservierung: https://app.resmio.com/substanz/widget?fullscreen=true&backg
+ roundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=
+ true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSign
+ up=true&width=400&nextAvailability=2027-01-29
 LOCATION:Substanz\, Ruppertstraße 28\, 80337 München
 URL:https://substanz-club.com/alle-events
 END:VEVENT
 BEGIN:VEVENT
 UID:55d1254a5c3964f7b9d8d23e@substanz-events
-DTSTAMP:20261220T104903Z
+DTSTAMP:20261221T125711Z
 DTSTART:20270221T190000Z
 SUMMARY:JULIA BRANDNER
 DESCRIPTION:Stand-Up Comedy Calm your Tits – Tour 2027\nBeginn: 20:00\nEi
@@ -135,7 +394,7 @@ URL:https://substanz-club.com/alle-events
 END:VEVENT
 BEGIN:VEVENT
 UID:32ae2a08434255c4205fdd3f@substanz-events
-DTSTAMP:20261220T104903Z
+DTSTAMP:20261221T125711Z
 DTSTART:20270314T190000Z
 SUMMARY:MWITA MATARO
 DESCRIPTION:Konzert Austrodrama – Tour\nBeginn: 20:00\nEinlass: 19:00\nOf
@@ -152,7 +411,7 @@ URL:https://substanz-club.com/alle-events
 END:VEVENT
 BEGIN:VEVENT
 UID:cc6ec375fa031d3ba77f900a@substanz-events
-DTSTAMP:20261220T104903Z
+DTSTAMP:20261221T125711Z
 DTSTART:20270315T190000Z
 SUMMARY:ROBIN VEHRS LIEST SCHLORPFIAN
 DESCRIPTION:Live-Tour \nBeginn: 20:00\nEinlass: 19:00\nOffizielle Quelle: h
@@ -169,7 +428,7 @@ URL:https://substanz-club.com/alle-events
 END:VEVENT
 BEGIN:VEVENT
 UID:e9b7362879544a2641ba71a9@substanz-events
-DTSTAMP:20261220T104903Z
+DTSTAMP:20261221T125711Z
 DTSTART:20270411T180000Z
 SUMMARY:AKRYL
 DESCRIPTION:Konzert Blanke Knoch glänzen nicht – Tour\nBeginn: 20:00\nEi
@@ -186,7 +445,7 @@ URL:https://substanz-club.com/alle-events
 END:VEVENT
 BEGIN:VEVENT
 UID:541d3403e3caf54e7dea8efd@substanz-events
-DTSTAMP:20261220T104903Z
+DTSTAMP:20261221T125711Z
 DTSTART:20270412T180000Z
 SUMMARY:SCHAUN WIR MAL
 DESCRIPTION:Filmemacher Dennis Baumann & Leonard Mink verlassen ihr Podcast
@@ -204,7 +463,7 @@ URL:https://substanz-club.com/alle-events
 END:VEVENT
 BEGIN:VEVENT
 UID:3c61c0083d8469e129c98891@substanz-events
-DTSTAMP:20261220T104903Z
+DTSTAMP:20261221T125711Z
 DTSTART:20270419T180000Z
 SUMMARY:KATLIX
 DESCRIPTION:Konzert 9 2 5 Tour\nBeginn: 20:00\nEinlass: 19:00\nOffizielle Q
@@ -221,7 +480,7 @@ URL:https://substanz-club.com/alle-events
 END:VEVENT
 BEGIN:VEVENT
 UID:08d6a8ec16d0638846103d90@substanz-events
-DTSTAMP:20261220T104903Z
+DTSTAMP:20261221T125711Z
 DTSTART:20270426T180000Z
 SUMMARY:LUCA-LEANDER WOLZ
 DESCRIPTION:Live-Show „Du bist nicht Schuld an deinem Struggle“\nBeginn
@@ -239,7 +498,7 @@ URL:https://substanz-club.com/alle-events
 END:VEVENT
 BEGIN:VEVENT
 UID:48942eaba99f9de8c6f791a9@substanz-events
-DTSTAMP:20261220T104903Z
+DTSTAMP:20261221T125711Z
 DTSTART:20270503T180000Z
 SUMMARY:SALLY LISA STARKEN
 DESCRIPTION:Die Demokratie-Tour 2027 Wir entscheiden wer regiert\nBeginn: 2
