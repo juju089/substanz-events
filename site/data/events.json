@@ -1,29 +1,7 @@
 {
   "source": "https://substanz-club.com/alle-events",
-  "updatedAt": "2026-12-26T11:40:02Z",
+  "updatedAt": "2026-12-27T11:46:48Z",
   "events": [
-    {
-      "id": "69fa766acf5217b921966cbe@substanz-events",
-      "date": "2026-12-22",
-      "title": "MUNICH MUSIC QUIZ",
-      "description": "Happy quizzing! Weekly music quiz hosted in German and English. Guess songs, get drinks, have fun!",
-      "start": "19:30",
-      "doors": "18:30",
-      "category": "Quiz",
-      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-22",
-      "source": "https://substanz-club.com/alle-events"
-    },
-    {
-      "id": "5b57c5b48ada314374b658d5@substanz-events",
-      "date": "2026-12-23",
-      "title": "WEIHNACHTLICHES FRITZ KOLA BINGO",
-      "description": "Schnapszahlen, eine nostalgische Bingomaschine und ganz viel Glück Host: Pegah",
-      "start": "20:00",
-      "doors": "18:30",
-      "category": "Bingo",
-      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2026-12-23",
-      "source": "https://substanz-club.com/alle-events"
-    },
     {
       "id": "4f3ad6997d66437ec6122544@substanz-events",
       "date": "2026-12-30",
@@ -50,7 +28,7 @@
       "id": "d7a2a7bb5573aba391e7b000@substanz-events",
       "date": "2027-01-02",
       "title": "DIE ETWAS ANDERE 80's PARTY",
-      "description": "Die besten Hits der 80er DJ Ron Maiden",
+      "description": "Original Vinyl aus der goldenen Era des Underground DJ Ron Maiden",
       "start": null,
       "doors": "18:30",
       "category": "Party",
@@ -209,6 +187,17 @@
       "doors": "18:30",
       "category": "Party",
       "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-22",
+      "source": "https://substanz-club.com/alle-events"
+    },
+    {
+      "id": "2fa3f6a4589ca473a8c18640@substanz-events",
+      "date": "2027-01-23",
+      "title": "DJ DON SCHMOCKOS PLAYGROUND",
+      "description": "Verschiedene Genres, eine Gemeinsamkeit: Man kann gar nicht anders, als zu tanzen!",
+      "start": null,
+      "doors": "18:30",
+      "category": "Party",
+      "ticket": "https://app.resmio.com/substanz/widget?fullscreen=true&backgroundColor=%23555555&color=%23ffffff&commentsDisabled=false&facebookLogin=true&fontSize=18px&height=400&linkBackgroundColor=%2307a7c4&newsletterSignup=true&width=400&nextAvailability=2027-01-23",
       "source": "https://substanz-club.com/alle-events"
     },
     {
